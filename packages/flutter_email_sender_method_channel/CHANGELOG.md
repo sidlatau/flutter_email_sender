@@ -1,3 +1,8 @@
+## 2.0.2
+
+- Android: keep the activity per plugin instance instead of in a field shared by all Flutter engines. When an activity was recreated, the old engine cleared the field after the new engine had set it, so `getCapabilities` reported `canSend: false` and `send` failed with `not_available` (#143).
+- Android: remove the activity result listener when the activity detaches.
+
 ## 2.0.1
 
 - Android: keep attachment copies in `filesDir/flutter_email_sender/` for three days instead of in `cacheDir`, which Android clears when storage runs low. Gmail failed with "Couldn't send attachment" when the copy was cleared before it uploaded the email, for example while offline (#84).

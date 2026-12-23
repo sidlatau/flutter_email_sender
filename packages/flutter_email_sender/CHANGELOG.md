@@ -1,3 +1,8 @@
+## 11.2.1
+
+- Android: after Android recreates the app's activity, `send` no longer throws `FlutterEmailSenderNotAvailableException` and `getCapabilities` no longer reports `canSend: false` although an email app is installed (#143).
+- Requires `flutter_email_sender_method_channel` 2.0.2.
+
 ## 11.2.0
 
 - Add Windows support: the default mail client's composer opens through Simple MAPI, which classic Outlook and Thunderbird support, or through a `mailto:` link for other mail clients such as the new Outlook (#88). Not yet tested with a real mail client; please report problems in #88.
